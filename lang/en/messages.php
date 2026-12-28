@@ -98,6 +98,24 @@ return [
     'privacy_contact_h'      => 'Contact',
     'privacy_contact_body'   => 'Questions about this policy: :link',
 
+    // Terms
+    'terms_title'            => 'Terms of Service',
+    'terms_updated'          => 'Last updated: 28 December 2026',
+    'terms_who_h'            => 'Who this applies to',
+    'terms_who_body'         => 'These terms apply to Cihan Ören\'s personal, single-user job search assistant application ("the app"). The app is used only by its owner, with the owner\'s own Google account. It is not a public service and is not offered to other users.',
+    'terms_does_h'           => 'What the app does',
+    'terms_does_body'        => 'The app reads job alert emails in the owner\'s Gmail with read-only access (gmail.readonly), lists the job postings, assesses how well they fit, and prepares personal application drafts for the owner. Applications are not sent automatically; every application is made with the owner\'s approval.',
+    'terms_asis_h'           => 'Use as is',
+    'terms_asis_body'        => 'The app is for personal use and is provided "as is". No guarantee is given of any particular result, or that it will run without interruption or errors. Fit assessments and drafts are supporting information only; the final decision and content are the owner\'s responsibility.',
+    'terms_access_h'         => 'Google account and access',
+    'terms_access_body'      => 'Access is granted with the permission of the owner\'s Google account and can be removed by the owner at any time at :link. Once access is removed, the app can no longer access Gmail.',
+    'terms_data_h'           => 'Data',
+    'terms_data_body'        => 'Data is handled as described in the Privacy Policy.',
+    'terms_changes_h'        => 'Changes',
+    'terms_changes_body'     => 'These terms may be updated. The current version is the one on this page.',
+    'terms_contact_h'        => 'Contact',
+    'terms_contact_body'     => 'Questions about these terms: :link',
+
     // Footer
     'footer_rights'     => 'All rights reserved.',
 

@@ -98,6 +98,24 @@ return [
     'privacy_contact_h'      => 'İletişim',
     'privacy_contact_body'   => 'Bu politika hakkındaki sorularınız için: :link',
 
+    // Terms
+    'terms_title'            => 'Hizmet Şartları',
+    'terms_updated'          => 'Son güncelleme: 28 Aralık 2026',
+    'terms_who_h'            => 'Kimler için geçerli',
+    'terms_who_body'         => 'Bu şartlar, Cihan Ören\'in kişisel ve tek kullanıcılı iş arama yardımcısı uygulaması ("uygulama") için geçerlidir. Uygulama yalnızca sahibi tarafından, kendi Google hesabıyla kullanılır. Kamuya açık bir hizmet değildir ve başka kullanıcılara sunulmaz.',
+    'terms_does_h'           => 'Uygulama ne yapar',
+    'terms_does_body'        => 'Uygulama, sahibinin Gmail\'indeki iş ilanı bildirim e-postalarını salt okunur erişimle (gmail.readonly) okur, ilanları listeler, uygunluk değerlendirmesi yapar ve sahibine kişisel başvuru taslakları hazırlar. Başvurular otomatik olarak gönderilmez; her başvuru sahibinin onayıyla yapılır.',
+    'terms_asis_h'           => 'Olduğu gibi kullanım',
+    'terms_asis_body'        => 'Uygulama kişisel kullanım içindir ve "olduğu gibi" sunulur. Belirli bir sonuç, kesintisiz çalışma veya hatasızlık garantisi verilmez. Değerlendirmeler ve taslaklar yalnızca yardımcı bilgidir; nihai karar ve içerik sahibinin sorumluluğundadır.',
+    'terms_access_h'         => 'Google hesabı ve erişim',
+    'terms_access_body'      => 'Erişim, sahibinin Google hesabı izniyle verilir ve sahibi tarafından istenildiği an :link adresinden kaldırılabilir. Erişim kaldırıldığında uygulama artık Gmail\'e erişemez.',
+    'terms_data_h'           => 'Veriler',
+    'terms_data_body'        => 'Veriler, Gizlilik Politikası\'nda açıklandığı şekilde işlenir.',
+    'terms_changes_h'        => 'Değişiklikler',
+    'terms_changes_body'     => 'Bu şartlar güncellenebilir. Geçerli sürüm bu sayfadaki sürümdür.',
+    'terms_contact_h'        => 'İletişim',
+    'terms_contact_body'     => 'Bu şartlar hakkındaki sorularınız için: :link',
+
     // Footer
     'footer_rights'     => 'Tüm hakları saklıdır.',
 
