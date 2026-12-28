@@ -90,7 +90,7 @@ return [
     'privacy_storage_h'      => 'Storage and security',
     'privacy_storage_body'   => 'Data is stored on a server under the owner\'s own control. The OAuth refresh token is kept in an access-restricted file and is not publicly accessible.',
     'privacy_sharing_h'      => 'Sharing',
-    'privacy_sharing_body'   => 'Data is not shared with, sold or transferred to third parties. Job posting text (not the user\'s other emails) may be sent to an AI model provider solely to score fit, under that provider\'s API terms.',
+    'privacy_sharing_body'   => 'Data is not shared with, sold or transferred to third parties, with one exception: job posting text (not the user\'s other emails) may be sent to an AI model provider solely to score fit, under that provider\'s API terms. The app does not use Gmail data to train AI models, for advertising or for profiling.',
     'privacy_google_h'       => 'Google API Services User Data Policy',
     'privacy_google_body'    => 'The app\'s use and transfer of information received from Google APIs adheres to the :link, including the Limited Use requirements.',
     'privacy_retention_h'    => 'Retention and deletion',

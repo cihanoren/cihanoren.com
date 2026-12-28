@@ -90,7 +90,7 @@ return [
     'privacy_storage_h'      => 'Saklama ve güvenlik',
     'privacy_storage_body'   => 'Veriler, sahibinin kendi kontrolündeki bir sunucuda saklanır. OAuth yenileme anahtarı erişimi kısıtlı bir dosyada tutulur ve herkese açık değildir.',
     'privacy_sharing_h'      => 'Paylaşım',
-    'privacy_sharing_body'   => 'Veriler üçüncü taraflarla paylaşılmaz, satılmaz veya aktarılmaz. İlan metinleri (kullanıcının diğer e-postaları değil), yalnızca uygunluk değerlendirmesi amacıyla ve o sağlayıcının API şartları kapsamında bir yapay zekâ modeli sağlayıcısına gönderilebilir.',
+    'privacy_sharing_body'   => 'Veriler üçüncü taraflarla paylaşılmaz, satılmaz veya aktarılmaz; tek bir istisna vardır: ilan metinleri (kullanıcının diğer e-postaları değil), yalnızca uygunluk değerlendirmesi amacıyla ve o sağlayıcının API şartları kapsamında bir yapay zekâ modeli sağlayıcısına gönderilebilir. Uygulama Gmail verilerini yapay zekâ modellerini eğitmek, reklam veya profilleme amacıyla kullanmaz.',
     'privacy_google_h'       => 'Google API Hizmetleri Kullanıcı Verileri Politikası',
     'privacy_google_body'    => 'Uygulamanın Google API\'lerinden aldığı bilgileri kullanması ve aktarması, Sınırlı Kullanım (Limited Use) gereklilikleri dahil olmak üzere :link\'na uygundur.',
     'privacy_retention_h'    => 'Saklama süresi ve silme',
