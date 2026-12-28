@@ -43,4 +43,14 @@ class HomeController extends Controller
 
         return view('public.resume', compact('experiences', 'educations'));
     }
+
+    public function privacy()
+    {
+        return view('public.privacy');
+    }
+
+    public function terms()
+    {
+        return view('public.terms');
+    }
 }
