@@ -78,6 +78,26 @@ return [
     'contact_send'      => 'Send Message',
     'contact_sending'   => 'Sending...',
 
+    // Privacy
+    'privacy_title'          => 'Privacy Policy',
+    'privacy_updated'        => 'Last updated: 28 December 2026',
+    'privacy_who_h'          => 'Who this is',
+    'privacy_who_body'       => 'This page is the privacy policy for Cihan Ören\'s personal, single-user job search assistant application ("the app"). The app is used only by its owner, Cihan Ören, with the owner\'s own Google account. It is not publicly distributed and has no other users.',
+    'privacy_access_h'       => 'What the app accesses',
+    'privacy_access_body'    => 'The app has read-only access to Gmail in the owner\'s Google account (https://www.googleapis.com/auth/gmail.readonly). It reads only job alert emails from services such as LinkedIn and kariyer.net, and extracts the job details in them (title, company, link). Other emails are not processed. The app does not send, delete or modify any email.',
+    'privacy_use_h'          => 'How data is used',
+    'privacy_use_body'       => 'The data is used only to list job postings for the owner, assess how well they fit, and prepare personal application drafts for the owner. It is not used for advertising, profiling, sale or any other purpose.',
+    'privacy_storage_h'      => 'Storage and security',
+    'privacy_storage_body'   => 'Data is stored on a server under the owner\'s own control. The OAuth refresh token is kept in an access-restricted file and is not publicly accessible.',
+    'privacy_sharing_h'      => 'Sharing',
+    'privacy_sharing_body'   => 'Data is not shared with, sold or transferred to third parties. Job posting text (not the user\'s other emails) may be sent to an AI model provider solely to score fit, under that provider\'s API terms.',
+    'privacy_google_h'       => 'Google API Services User Data Policy',
+    'privacy_google_body'    => 'The app\'s use and transfer of information received from Google APIs adheres to the :link, including the Limited Use requirements.',
+    'privacy_retention_h'    => 'Retention and deletion',
+    'privacy_retention_body' => 'Data is kept until the owner decides to delete it. The owner can remove the app\'s access at any time from Google account settings (:link) and delete the data stored on the server. Once access is removed, the app can no longer access Gmail.',
+    'privacy_contact_h'      => 'Contact',
+    'privacy_contact_body'   => 'Questions about this policy: :link',
+
     // Footer
     'footer_rights'     => 'All rights reserved.',
 
