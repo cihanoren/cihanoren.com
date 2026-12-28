@@ -9,6 +9,8 @@ it('shows the privacy policy in English to guests', function () {
     $response->assertSee('https://www.googleapis.com/auth/gmail.readonly');
     $response->assertSee('including the Limited Use requirements');
     $response->assertSee('https://developers.google.com/terms/api-services-user-data-policy', false);
+    $response->assertDontSee(url('/terms'), false);
+    $response->assertDontSee('href="/terms"', false);
     $this->assertGuest();
 });
 
