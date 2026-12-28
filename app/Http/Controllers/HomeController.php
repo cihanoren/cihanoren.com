@@ -48,4 +48,9 @@ class HomeController extends Controller
     {
         return view('public.privacy');
     }
+
+    public function terms()
+    {
+        return view('public.terms');
+    }
 }
